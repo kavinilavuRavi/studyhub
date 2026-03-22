@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyHub Home</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+<script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+<header>
+  <div class="brand">🎓 StudyHub</div>
+  <div class="menu" onclick="openMenu()">
+   
+
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</header>
+
+<div class="motivation">
+  Learn Today, Lead Tomorrow
+</div>
+
+<div class="side-menu" id="sideMenu">
+  <div class="profile">
+    <img src="https://ui-avatars.com/api/?name={{ username }}&background=4f46e5&color=fff&size=128" alt="User">
+    <div class="profile-info">
+    <h3>{{ username }}</h3>
+    <p>{{ email }}</p>
+    </div>
+  </div>
+
+  <div class="menu-items">
+    <div onclick="menuAction('history')"><i data-lucide="history"></i>History</div>
+    <div onclick="menuAction('download')"><i data-lucide="download"></i>Downloaded</div>
+    <div onclick="menuAction('settings')"><i data-lucide="settings"></i>Settings</div>
+    <div onclick="menuAction('logout')"><i data-lucide="log-out"></i>Logout</div>
+  </div>
+</div>
+
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+<main class="container">
+  <div class="card" data-target="/batch"><div class="icon"><i data-lucide="book-open"></i></div><p>Study Material</p></div>
+  <div class="card" data-target="/chatbot"><div class="icon"><i data-lucide="bot"></i></div><p>AI Chatbox</p></div>
+  <div class="card" data-target="/events"><div class="icon"><i data-lucide="calendar-days"></i></div><p>Events</p></div>
+
+</main>
+<script src="{{ url_for('static', filename='home.js') }}"></script>
+<script>
+  lucide.createIcons();
+</script>
+
+<!-- Settings Modal -->
+<div id="settingsModal" class="settings-modal">
+  <div class="settings-box">
+    <h3>Settings</h3>
+
+    <div class="setting-item">
+      <label>Theme</label>
+      <select id="themeSelect">
+        <option value="dark">Dark</option>
+        <option value="light">Light</option>
+      </select>
+    </div>
+
+   
+
+
+    <div class="setting-item">
+      <label>Language</label>
+      <select id="languageSelect">
+       <option value="en">English</option>
+  <option value="hi">Hindi</option>
+  <option value="ta">Tamil</option>
+  <option value="te">Telugu</option>
+  <option value="ml">Malayalam</option>
+      </select>
+    </div>
+
+    <button onclick="closeSettings()">Done</button>
+  </div>
+</div>
+
+
+
+</body>
+</html>
