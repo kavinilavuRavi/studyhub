@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📚 StudyHub 
 
 # 🚀 Project Overview
@@ -178,11 +177,7 @@ Restart the Flask server
 
 - Improved UI animations
 
-# 👨‍💻 Developer
-
-- Yamunasri Raja - Frontend Developer
-- Nivedha - Backend Developer
-- Kavinilavu  - Database Administrator
+# 👨‍💻 project details
 
 Project Name: StudyHub
 
@@ -198,6 +193,4 @@ Editor: Visual Studio Code
 
 ✔️ VS Code Compatible
 =======
-# studyhub
-A web-based platform for students to upload, manage, and access study materials with AI-powered assistance.
->>>>>>> 02eb57255bc39fc3b5efc13c14ef4948d4813d78
+
