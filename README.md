@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📚 StudyHub 
 
 # 🚀 Project Overview
@@ -196,3 +197,7 @@ Editor: Visual Studio Code
 ✔️ Academic Project Ready
 
 ✔️ VS Code Compatible
+=======
+# studyhub
+A web-based platform for students to upload, manage, and access study materials with AI-powered assistance.
+>>>>>>> 02eb57255bc39fc3b5efc13c14ef4948d4813d78
